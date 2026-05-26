@@ -1,0 +1,11 @@
+.env
+.env.local
+
+codealike.json
+
+postgres/*
+.vscode/*
+.deepeval/*
+**/__pycache__/
+*.pyc
+
